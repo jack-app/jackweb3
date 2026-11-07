@@ -18,6 +18,7 @@
     "@fullcalendar/list": "^6.1.14",
     "@fullcalendar/react": "^6.1.11",
     "@notionhq/client": "^2.2.14",
+    "@types/sharp": "^0.31.1",
     "color-thief-react": "^2.1.0",
     "destyle.css": "^4.0.1",
     "embla-carousel-react": "^8.0.2",
@@ -32,6 +33,7 @@
     "recharts": "^2.12.7",
     "sass": "^1.72.0",
     "satori": "^0.10.13",
+    "sharp": "^0.35.5",
     "styled-components": "^6.1.11",
     "tailwindcss": "^3.4.3",
     "tocbot": "^4.28.2"
