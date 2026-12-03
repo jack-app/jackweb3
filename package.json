@@ -22,7 +22,7 @@
     "color-thief-react": "^2.1.0",
     "destyle.css": "^4.0.1",
     "embla-carousel-react": "^8.0.2",
-    "next": "16.4.1",
+    "next": "^16.4.6",
     "plop": "^4.0.1",
     "react": "^18",
     "react-content-loader": "^7.0.0",
@@ -40,14 +40,10 @@
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^5.6.0",
-    "@storybook/addon-essentials": "^8.0.2",
-    "@storybook/addon-interactions": "^8.0.2",
     "@storybook/addon-links": "^10.6.5",
     "@storybook/addon-onboarding": "^10.6.5",
-    "@storybook/blocks": "^8.0.2",
     "@storybook/nextjs": "^10.6.5",
     "@storybook/react": "^10.6.5",
-    "@storybook/test": "^8.0.2",
     "@types/node": "^24",
     "@types/react": "^18",
     "@types/react-dom": "^18",
@@ -65,6 +61,6 @@
     "typescript": "^5"
   },
   "engines": {
-    "node": "24.22.1"
+    "node": "24.x"
   }
 }
