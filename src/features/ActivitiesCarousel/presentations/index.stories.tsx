@@ -17,7 +17,7 @@ const meta: Meta<T> = {
     handlePrevButton: { action: "handlePrevButton" },
     handleNextButton: { action: "handleNextButton" },
     handleRadioButton: { action: "handleRadioButton" },
-    images: { control: { type: "array" } },
+    images: { control: { type: "object" } },
     selectedIndex: { control: { type: "number" } },
     emblaRef: { control: { type: "object" } },
   },

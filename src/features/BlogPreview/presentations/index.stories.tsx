@@ -42,14 +42,10 @@ const meta: Meta<T> = {
       },
     },
     setInputNotionURL: {
-      control: {
-        type: "function",
-      },
+      control: false,
     },
     showPreview: {
-      control: {
-        type: "function",
-      },
+      control: false,
     },
   },
 };
