@@ -14,7 +14,7 @@ const meta: Meta<T> = {
     image: { control: "text" },
     date: { control: "text" },
     title: { control: "text" },
-    tags: { control: "array" },
+    tags: { control: "object" },
   },
 };
 
