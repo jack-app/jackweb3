@@ -5,10 +5,15 @@ const nextConfig = {
     scrollRestoration: true,
   },
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
         hostname: "www.notion.so",
+      },
+      {
+        protocol: "https",
+        hostname: "app.notion.com",
       },
       {
         protocol: "https",

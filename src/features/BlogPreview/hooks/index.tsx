@@ -18,7 +18,7 @@ export const useBlogPreview = ({ notionId }: Props) => {
   const [blocks, setBlocks] = useState<Block[] | null>(null);
   const [pageInfo, setPageInfo] = useState<PageInfo | null>(null);
   const [inputNotionURL, setInputNotionURL] = useState<string>(
-    notionId ? `https://www.notion.so/${notionId}` : "",
+    notionId ? `https://app.notion.com/p/${notionId}` : "",
   );
 
   // check if notionId exist in query param
@@ -45,7 +45,7 @@ export const useBlogPreview = ({ notionId }: Props) => {
       .catch((err) => {
         console.error(err);
         setLoading(false);
-        alert(`記事の取得に失敗しました。https://www.notion.so/${notionId}`);
+        alert(`記事の取得に失敗しました。https://app.notion.com/p/${notionId}`);
       });
     return () => {
       setPageInfo(null);
@@ -58,12 +58,12 @@ export const useBlogPreview = ({ notionId }: Props) => {
   const showPreview = async () => {
     // get notionId from query param
     if (!inputNotionURL) return;
-    if (inputNotionURL.indexOf("https://www.notion.so/") === -1) {
+    if (inputNotionURL.indexOf("https://app.notion.com/p/") === -1) {
       console.error("Invalid URL");
       alert(`Invalid URL: ${inputNotionURL}`);
       return;
     }
-    let urlWithoutNotion = inputNotionURL.replace("https://www.notion.so/", "");
+    let urlWithoutNotion = inputNotionURL.replace("https://app.notion.com/p/", "");
     if (urlWithoutNotion.includes("?")) {
       urlWithoutNotion = urlWithoutNotion.split("?")[0];
     }
@@ -104,7 +104,7 @@ export const useBlogPreview = ({ notionId }: Props) => {
         setPageInfo(null);
         setBlocks(null);
         setLoading(false);
-        alert(`記事の取得に失敗しました。https://www.notion.so/${id}`);
+        alert(`記事の取得に失敗しました。https://app.notion.com/p/${id}`);
         return;
       });
     return () => {
