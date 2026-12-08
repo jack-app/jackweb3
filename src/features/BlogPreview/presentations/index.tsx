@@ -53,7 +53,7 @@ export const BlogPreviewPresentation: React.FC<Props> = ({
             <input
               type="text"
               className={styles.input}
-              placeholder="https://www.notion.so/"
+              placeholder="https://app.notion.com/p/"
               value={inputNotionURL}
               onChange={(e) => setInputNotionURL(e.target.value)}
             />
