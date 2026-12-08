@@ -12,6 +12,10 @@ const nextConfig = {
       },
       {
         protocol: "https",
+        hostname: "app.notion.com",
+      },
+      {
+        protocol: "https",
         hostname: "developer.apple.com",
       },
       {
