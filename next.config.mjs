@@ -5,6 +5,7 @@ const nextConfig = {
     scrollRestoration: true,
   },
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
